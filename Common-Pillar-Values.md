@@ -1,3 +1,5 @@
+`./pillar` contains sample sls and a top file for your perusal. This section delves into more detail about the values you may find or need in the pillar sls files you generate.
+
 Values currently in use:
 
 ## Backend ##
